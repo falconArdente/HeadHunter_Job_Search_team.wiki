@@ -51,6 +51,7 @@
 - Перечень требуемых ключевых навыков
 
 Есть возможность добавить вакансию в "Избранное", поделиться ссылкой на вакансию или открыть её в другом приложении.
+
 ![favSmall](https://github.com/user-attachments/assets/6e0c5f93-a436-4d8f-aa9a-0626bd8e4717)
 ![shareSmall](https://github.com/user-attachments/assets/1131a2e6-be1e-4836-869a-7f540a9ef669)
 
