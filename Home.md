@@ -64,6 +64,3 @@
 
 ## Экран информации о команде разработчиков
 ![devsSmall](https://github.com/user-attachments/assets/706d70cd-0cab-4843-bdba-336798347227)
-
-[Подробнее о команде разработчиков...](https://github.com/falconArdente/HeadHunter_Job_Search_team/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-%D0%B8-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D1%8F)
-
